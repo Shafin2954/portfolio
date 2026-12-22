@@ -4,7 +4,7 @@ Personal portfolio of Shafin Ahmed, an applied statistics & data science student
 and working developer. Ships AI tools, data pipelines, and production software —
 across data, code, and craft.
 
-**Live:** <https://shafin2954.github.io>
+**Live:** <https://shafin2954.github.io/portfolio/>
 
 ---
 
@@ -18,7 +18,7 @@ across data, code, and craft.
 ## Structure
 
 ```
-/  index.html  gallery.html  README.md  CLAUDE.md  .gitignore
+/  index.html  gallery.html  README.md
 css/    styles.css          — all site styles
 js/     script.js           — main page interactions (cursor, lens, work overlay, scroll)
         gallery.js          — workshop page interactions
